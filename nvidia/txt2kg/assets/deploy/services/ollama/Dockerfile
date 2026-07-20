@@ -1,4 +1,4 @@
-FROM ollama/ollama:0.12.6
+FROM ollama/ollama:0.32.1
 
 # Copy the entrypoint script
 COPY entrypoint.sh /entrypoint.sh
